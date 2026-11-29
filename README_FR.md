@@ -5,7 +5,7 @@ Reconstruire les briques d'un modèle de langue à la main, sans PyTorch et sans
 **Léo Mégret**  
 Master Linguistique Informatique, Université Paris Cité
 
-> **État du dépôt** — étape 3 sur 6.
+> **État du dépôt** — étape 2 sur 6.
 
 ---
 
@@ -31,9 +31,8 @@ m'arrête dessus.
 |---|---|---|---:|---|
 | **1** | Algèbre, perceptron, et pourquoi il faut des couches | `src/algebre.py`, `src/perceptron.py`, `src/operateurs_logiques.py` | 13 | [`algebre-et-perceptron`](notes/algebre-et-perceptron.md) |
 | **2** | La rétropropagation, écrite à la main | `src/reseau.py`, `src/donnees.py` | 11 | [`retropropagation`](notes/retropropagation.md) |
-| **3** | Les plongements lexicaux, du symbole au vecteur | `src/plongements.py` | 13 | [`plongements`](notes/plongements.md) |
 
-**37** tests au total.
+**24** tests au total.
 
 ---
 
@@ -45,19 +44,16 @@ Le sac de mots donne exactement le même vecteur à *le chien mord l'homme* et �
 **2. La rétropropagation, écrite à la main**  
 Sur le problème des spirales, un modèle linéaire reste au niveau du hasard ; deux couches séparent les classes. Chaque gradient est vérifié par différences finies.
 
-**3. Les plongements lexicaux, du symbole au vecteur**  
-Les plongements ne sont jamais l'objectif. Ils sont un effet de bord d'une tâche de prédiction, et personne n'a annoté de similarité : elle émerge de la co-occurrence. C'est déjà BERT et GPT, avec un encodeur plus faible.
-
 ---
 
 ## Lancer le code
 
 ```bash
-python -m src.plongements
+python -m src.reseau
+python -m src.donnees
 
 python -m tests.test_fondations
 python -m tests.test_reseau
-python -m tests.test_plongements
 ```
 
 ---
