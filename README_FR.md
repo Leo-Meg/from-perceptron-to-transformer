@@ -5,7 +5,7 @@ Reconstruire les briques d'un modèle de langue à la main, sans PyTorch et sans
 **Léo Mégret**  
 Master Linguistique Informatique, Université Paris Cité
 
-> **État du dépôt** — étape 3 sur 6.
+> **État du dépôt** — étape 4 sur 6.
 
 ---
 
@@ -32,8 +32,9 @@ m'arrête dessus.
 | **1** | Algèbre, perceptron, et pourquoi il faut des couches | `src/algebre.py`, `src/perceptron.py`, `src/operateurs_logiques.py` | 13 | [`algebre-et-perceptron`](notes/algebre-et-perceptron.md) |
 | **2** | La rétropropagation, écrite à la main | `src/reseau.py`, `src/donnees.py` | 11 | [`retropropagation`](notes/retropropagation.md) |
 | **3** | Les plongements lexicaux, du symbole au vecteur | `src/plongements.py` | 13 | [`plongements`](notes/plongements.md) |
+| **4** | Les séquences, RNN, LSTM et l'encodeur-décodeur | `src/recurrent.py`, `src/seq2seq.py` | 11 | [`sequences-rnn-lstm`](notes/sequences-rnn-lstm.md) |
 
-**37** tests au total.
+**48** tests au total.
 
 ---
 
@@ -48,16 +49,21 @@ Sur le problème des spirales, un modèle linéaire reste au niveau du hasard ; 
 **3. Les plongements lexicaux, du symbole au vecteur**  
 Les plongements ne sont jamais l'objectif. Ils sont un effet de bord d'une tâche de prédiction, et personne n'a annoté de similarité : elle émerge de la co-occurrence. C'est déjà BERT et GPT, avec un encodeur plus faible.
 
+**4. Les séquences, RNN, LSTM et l'encodeur-décodeur**  
+Le gradient qui disparaît est localisé précisément : sur 40 pas, seuls les derniers reçoivent quelque chose. Toute la séquence doit passer par un unique vecteur de taille fixe.
+
 ---
 
 ## Lancer le code
 
 ```bash
-python -m src.plongements
+python -m src.recurrent
+python -m src.seq2seq
 
 python -m tests.test_fondations
 python -m tests.test_reseau
 python -m tests.test_plongements
+python -m tests.test_recurrent
 ```
 
 ---
