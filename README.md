@@ -5,7 +5,7 @@ Rebuilding the parts of a language model by hand, without PyTorch and without au
 **Léo Mégret**  
 MSc Computational Linguistics, Université Paris Cité
 
-> **Repository status** — step 2 of 6.
+> **Repository status** — step 3 of 6.
 
 ---
 
@@ -30,8 +30,9 @@ it.
 |---|---|---|---:|---|
 | **1** | Algebra, the perceptron, and why layers are needed | `src/algebre.py`, `src/perceptron.py`, `src/operateurs_logiques.py` | 13 | [`algebre-et-perceptron`](notes/algebre-et-perceptron.md) |
 | **2** | Back-propagation, written by hand | `src/reseau.py`, `src/donnees.py` | 11 | [`retropropagation`](notes/retropropagation.md) |
+| **3** | Word embeddings, from symbol to vector | `src/plongements.py` | 13 | [`plongements`](notes/plongements.md) |
 
-**24** tests in total.
+**37** tests in total.
 
 ---
 
@@ -43,16 +44,19 @@ A bag of words gives the exact same vector to *the dog bites the man* and *the m
 **2. Back-propagation, written by hand**  
 On the spirals problem a linear model is stuck at chance; a two-layer network separates the classes. Every gradient is checked against finite differences.
 
+**3. Word embeddings, from symbol to vector**  
+Embeddings are never the objective. They are a side effect of a prediction task, and nobody annotated similarity — it emerges from co-occurrence. That is already BERT and GPT, with a weaker encoder.
+
 ---
 
 ## Running it
 
 ```bash
-python -m src.reseau
-python -m src.donnees
+python -m src.plongements
 
 python -m tests.test_fondations
 python -m tests.test_reseau
+python -m tests.test_plongements
 ```
 
 ---
