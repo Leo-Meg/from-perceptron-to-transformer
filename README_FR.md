@@ -2,10 +2,10 @@
 
 Reconstruire les briques d'un modèle de langue à la main, sans PyTorch et sans différentiation automatique.
 
-**Léo Mégret** — implémentation, notes techniques en français.  
-**Haeeul Hwang** — documentation anglaise, documentation coréenne, relecture.
+**Léo Mégret**  
+Master Linguistique Informatique, Université Paris Cité
 
-> **État du dépôt** — étape 2 sur 6, publiée par Léo Mégret.
+> **État du dépôt** — étape 2 sur 6.
 
 ---
 
@@ -27,10 +27,10 @@ m'arrête dessus.
 
 ## Les étapes
 
-| | Étape | Modules | Tests | Publiée par | Note détaillée (français) |
-|---|---|---|---:|---|---|
-| **1** | Algèbre, perceptron, et pourquoi il faut des couches | `src/algebre.py`, `src/perceptron.py`, `src/operateurs_logiques.py` | 13 | Léo | [`algebre-et-perceptron`](notes/algebre-et-perceptron.md) |
-| **2** | La rétropropagation, écrite à la main | `src/reseau.py`, `src/donnees.py` | 11 | Léo | [`retropropagation`](notes/retropropagation.md) |
+| | Étape | Modules | Tests | Note détaillée (français) |
+|---|---|---|---:|---|
+| **1** | Algèbre, perceptron, et pourquoi il faut des couches | `src/algebre.py`, `src/perceptron.py`, `src/operateurs_logiques.py` | 13 | [`algebre-et-perceptron`](notes/algebre-et-perceptron.md) |
+| **2** | La rétropropagation, écrite à la main | `src/reseau.py`, `src/donnees.py` | 11 | [`retropropagation`](notes/retropropagation.md) |
 
 **24** tests au total.
 
@@ -58,7 +58,7 @@ python -m tests.test_reseau
 
 ---
 
-## Comment nous travaillons
+## Comment je travaille
 
 **Rien à télécharger.** Le corpus est écrit dans le code. Tous mes
 notebooks de master commençaient par un `wget` vers un serveur universitaire ou
@@ -74,9 +74,8 @@ j'avais rendu était faux ou incomplet, je le dis et je donne le bon.
 que j'attendais, j'écris ce que j'ai trouvé.
 
 **Le code est commenté en français**, parce que c'est la langue dans laquelle je
-l'ai pensé. La documentation est en anglais, et en coréen quand Haeeul est
-passée dessus.
+l'ai pensé. La documentation existe en anglais et en français.
 
 ---
 
-*English: [README.md](README.md) · [CONTRIBUTORS.md](CONTRIBUTORS.md)*
+*English : [README.md](README.md)*

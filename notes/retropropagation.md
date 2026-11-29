@@ -2,7 +2,7 @@
 
 > Étape 2 sur 6 du dépôt.
 
-> **Où j'en suis.** La étape 1 posait les briques et montrait pourquoi il faut
+> **Où j'en suis.** L'étape 1 posait les briques et montrait pourquoi il faut
 > des couches. Ici j'apprends enfin ces couches, je réimplémente en NumPy pur
 > le mécanisme complet que PyTorch cache derrière `loss.backward()`.
 > Aucune différentiation automatique, aucun `torch`.
